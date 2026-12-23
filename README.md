@@ -1,7 +1,7 @@
 
 <div align="center">
 
-![Raditya Pratama — Developer](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:312E81,100:06B6D4&height=230&section=header&text=Raditya%20Pratama&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=DEVELOPER%20%7C%20CREATIVE%20PROBLEM%20SOLVER&descAlignY=60&descSize=16&animation=fadeIn)
+![Sasa — Developer](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:312E81,100:06B6D4&height=230&section=header&text=Raditya%20Pratama&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=DEVELOPER%20%7C%20CREATIVE%20PROBLEM%20SOLVER&descAlignY=60&descSize=16&animation=fadeIn)
 
 ### Halo, saya Raditya Pratama 👋
 
